@@ -36,26 +36,3 @@ $${\space \color{#e0e0e0}but \space \color{#e0e0e0}it \space \color{#e0e0e0}sure
   <a href="" target="_blank"><img width="25" src="https://gifcity.carrd.co/assets/images/gallery92/e9c997f9.gif?v=49efbe4c"></a>ㅤ » Please be patient with me. I can be quite slow at times...
   
 </details>
-
-
-<details align="center">
-
-<summary>ㅤ ${\textsf{\color{#e0e0e0}My top kins/fictionkins}}$ !! </summary>
-
-  <a href="" target="_blank"><img width="26" src="https://file.garden/aW_DAafqA36RH8b9/GitHub/topher.png"></a>ㅤ ★ [Topher Bus](https://villains.fandom.com/wiki/Topher_Bus) [ Clone High ] ・ Heavy Fictkin.
-  
-  <a href="" target="_blank"><img width="26" src="https://file.garden/aW_DAafqA36RH8b9/GitHub/adam%20sip.png"></a>ㅤ ᯓ [Adam](https://villains.fandom.com/wiki/Adam_(Hellaverse)) [ Hazbin Hotel ] ・ Fictkin.
-
-  <a href="" target="_blank"><img width="22" src="https://file.garden/aW_DAafqA36RH8b9/GitHub/eric%20cartman.png"></a> ㅤ ᯓ [Eric T. Cartman](https://villains.fandom.com/wiki/Eric_Cartman) [ South Park ] ・ Flicker fiction.
-
-  <a href="" target="_blank"><img width="25" src="https://file.garden/aW_DAafqA36RH8b9/GitHub/sheldon.png"></a>ㅤ ᯓ [Sheldon Cooper](https://characterpedia.fandom.com/wiki/Sheldon_Cooper) [ TBBT ] ・ Flicker Fiction.
-
-  <a href="" target="_blank"><img width="32" src="https://file.garden/aW_DAafqA36RH8b9/GitHub/maddox.png"></a>ㅤᯓ [Dr. Maddox Hickey](https://docs.google.com/document/d/1G55X3VHZhBSBKIfZiAAfil9Uyn8-GwWaI1tQaddDcR4/edit?usp=sharing) [ P:M.A.D. ] ・ Flicker Fiction.
-
-  <a href="" target="_blank"><img width="26" src="https://file.garden/aW_DAafqA36RH8b9/GitHub/max%20g.png"></a>ㅤ ᯓ [Max G - not irl](https://braindump.fandom.com/wiki/Max) [ Brain Dump ] ・ Kin.
-
-  <a href="" target="_blank"><img width="25" src="https://file.garden/aW_DAafqA36RH8b9/GitHub/charlie%20dompler.png"></a>ㅤ ᯓ [Charlie Dompler](https://smilingfriends.fandom.com/wiki/Charlie_Dompler) [ Smiling Friends ] ・ Kin.
-
-  <a href="https://file.garden/Zy_Q1dCuUwZRDNyl/gourdyicon.png" target="_blank"><img width="25" src="https://file.garden/aW_DAafqA36RH8b9/GitHub/gumball.png"></a>ㅤ ᯓ [Gumball Watterson](https://theamazingworldofgumball.fandom.com/wiki/Gumball_Watterson) [ TAWoG ] ・ Kin.
-  
-</details>
